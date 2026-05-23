@@ -1,0 +1,249 @@
+{
+  "Python_Full_Stack": {
+    "Title": "Python Full Stack Development",
+    "Duration": "6 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Ravi Kumar",
+        "Qualification": "B.Tech CSE",
+        "Experience": "5 Years",
+        "MobileNumber": "9876543210",
+        "Email": "ravi@codingfataka.com",
+        "Role": "Backend Trainer"
+      },
+      {
+        "Name": "Sneha Reddy",
+        "Qualification": "MCA",
+        "Experience": "3 Years",
+        "MobileNumber": "9123456780",
+        "Email": "sneha@codingfataka.com",
+        "Role": "Frontend Trainer"
+      }
+    ],
+    "Description": "Learn frontend, backend, APIs, and deployment using Python technologies.",
+    "Published_At": "2025-01-10",
+    "Status": "Active",
+    "Level": "Beginner to Advanced",
+    "Language": "English",
+    "Course_Fee": 24999,
+    "Rating": 4.8,
+    "Total_Students": 1240,
+    "Certificate_Available": true
+  },
+
+  "Java_Masterclass": {
+    "Title": "Java Masterclass",
+    "Duration": "5 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Arun Teja",
+        "Qualification": "M.Tech",
+        "Experience": "6 Years",
+        "MobileNumber": "9988776655",
+        "Email": "arun@codingfataka.com",
+        "Role": "Java Trainer"
+      }
+    ],
+    "Description": "Complete Java programming with OOPs, collections, JDBC, and projects.",
+    "Published_At": "2024-11-15",
+    "Status": "Active",
+    "Level": "Intermediate",
+    "Language": "English",
+    "Course_Fee": 19999,
+    "Rating": 4.7,
+    "Total_Students": 980,
+    "Certificate_Available": true
+  },
+
+  "Data_Science": {
+    "Title": "Data Science with Python",
+    "Duration": "4 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Keerthi Sharma",
+        "Qualification": "M.Sc Data Science",
+        "Experience": "4 Years",
+        "MobileNumber": "9012345678",
+        "Email": "keerthi@codingfataka.com",
+        "Role": "Data Science Trainer"
+      }
+    ],
+    "Description": "Learn NumPy, Pandas, visualization, and machine learning basics.",
+    "Published_At": "2025-02-05",
+    "Status": "Active",
+    "Level": "Beginner",
+    "Language": "English",
+    "Course_Fee": 21999,
+    "Rating": 4.6,
+    "Total_Students": 760,
+    "Certificate_Available": true
+  },
+
+  "Web_Development": {
+    "Title": "Modern Web Development",
+    "Duration": "3 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Nikhil Verma",
+        "Qualification": "BCA",
+        "Experience": "5 Years",
+        "MobileNumber": "9090909090",
+        "Email": "nikhil@codingfataka.com",
+        "Role": "Frontend Developer"
+      }
+    ],
+    "Description": "HTML, CSS, JavaScript, React basics, and responsive design.",
+    "Published_At": "2024-12-01",
+    "Status": "Active",
+    "Level": "Beginner",
+    "Language": "English",
+    "Course_Fee": 14999,
+    "Rating": 4.5,
+    "Total_Students": 1500,
+    "Certificate_Available": true
+  },
+
+  "Machine_Learning": {
+    "Title": "Machine Learning Bootcamp",
+    "Duration": "5 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Rahul Jain",
+        "Qualification": "M.Tech AI",
+        "Experience": "7 Years",
+        "MobileNumber": "9871234560",
+        "Email": "rahul@codingfataka.com",
+        "Role": "ML Engineer"
+      }
+    ],
+    "Description": "Introduction to ML algorithms, training models, and projects.",
+    "Published_At": "2025-03-12",
+    "Status": "Inactive",
+    "Level": "Advanced",
+    "Language": "English",
+    "Course_Fee": 29999,
+    "Rating": 4.9,
+    "Total_Students": 540,
+    "Certificate_Available": true
+  },
+
+  "Cyber_Security": {
+    "Title": "Cyber Security Essentials",
+    "Duration": "4 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Vamsi Krishna",
+        "Qualification": "B.Tech IT",
+        "Experience": "5 Years",
+        "MobileNumber": "9345678901",
+        "Email": "vamsi@codingfataka.com",
+        "Role": "Security Analyst"
+      }
+    ],
+    "Description": "Learn ethical hacking, network security, and cyber defense basics.",
+    "Published_At": "2025-01-20",
+    "Status": "Active",
+    "Level": "Intermediate",
+    "Language": "English",
+    "Course_Fee": 25999,
+    "Rating": 4.7,
+    "Total_Students": 680,
+    "Certificate_Available": true
+  },
+
+  "Cloud_Computing": {
+    "Title": "Cloud Computing with AWS",
+    "Duration": "5 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Sathish Rao",
+        "Qualification": "MCA",
+        "Experience": "6 Years",
+        "MobileNumber": "9456781234",
+        "Email": "sathish@codingfataka.com",
+        "Role": "Cloud Engineer"
+      }
+    ],
+    "Description": "Understand cloud infrastructure, AWS services, and deployment concepts.",
+    "Published_At": "2025-02-18",
+    "Status": "Active",
+    "Level": "Intermediate",
+    "Language": "English",
+    "Course_Fee": 27999,
+    "Rating": 4.8,
+    "Total_Students": 520,
+    "Certificate_Available": true
+  },
+
+  "DevOps_Engineering": {
+    "Title": "DevOps Engineering",
+    "Duration": "4 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Ajay Mehta",
+        "Qualification": "B.Tech",
+        "Experience": "7 Years",
+        "MobileNumber": "9567812345",
+        "Email": "ajay@codingfataka.com",
+        "Role": "DevOps Engineer"
+      }
+    ],
+    "Description": "Learn CI/CD pipelines, Docker, Kubernetes, and automation tools.",
+    "Published_At": "2024-10-28",
+    "Status": "Active",
+    "Level": "Advanced",
+    "Language": "English",
+    "Course_Fee": 31999,
+    "Rating": 4.9,
+    "Total_Students": 430,
+    "Certificate_Available": true
+  },
+
+  "UI_UX_Design": {
+    "Title": "UI/UX Design Fundamentals",
+    "Duration": "3 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Pooja Nair",
+        "Qualification": "B.Des",
+        "Experience": "4 Years",
+        "MobileNumber": "9678123450",
+        "Email": "pooja@codingfataka.com",
+        "Role": "UI/UX Designer"
+      }
+    ],
+    "Description": "Learn wireframing, prototyping, and user-centered design principles.",
+    "Published_At": "2025-03-02",
+    "Status": "Inactive",
+    "Level": "Beginner",
+    "Language": "English",
+    "Course_Fee": 17999,
+    "Rating": 4.4,
+    "Total_Students": 810,
+    "Certificate_Available": true
+  },
+
+  "Artificial_Intelligence": {
+    "Title": "Artificial Intelligence Program",
+    "Duration": "6 Months",
+    "Trainer_Details": [
+      {
+        "Name": "Harsha Patel",
+        "Qualification": "M.Tech AI",
+        "Experience": "8 Years",
+        "MobileNumber": "9789012345",
+        "Email": "harsha@codingfataka.com",
+        "Role": "AI Specialist"
+      }
+    ],
+    "Description": "Master AI fundamentals, neural networks, and intelligent systems.",
+    "Published_At": "2025-04-01",
+    "Status": "Active",
+    "Level": "Advanced",
+    "Language": "English",
+    "Course_Fee": 34999,
+    "Rating": 4.9,
+    "Total_Students": 390,
+    "Certificate_Available": true
+  }
+}
