@@ -1,6 +1,7 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
 import CourseManager as cm
+import helpers.index_helper as ih
 
 
 root = tk.Tk()
@@ -77,11 +78,11 @@ def load_courses(courses):
             )
 
 def show_active_courses():
-    courses = cm.all_courses("Active")
+    courses = ih.filter_by_status("Active")
     load_courses(courses)
 
 def show_inactive_courses():
-    courses = cm.all_courses("Inactive")
+    courses = ih.filter_by_status("Inactive")
     load_courses(courses)
 
 def search_course():
