@@ -34,7 +34,7 @@ search_entry.grid(row=0, column=1, pady=10, padx=10)
 # Treeview Table
 # -----------------------------
 
-columns = cm.display_information
+columns = ["Title", "Duration", "Course_Fee", "Status", "Rating"]
 
 course_table = ttk.Treeview(root, columns=columns, show="headings", height=10)
 for col in columns:

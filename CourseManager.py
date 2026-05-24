@@ -20,7 +20,14 @@ def load_courses():
     with open("Data\CoursesData.json", "r") as file:
         return json.load(file)
 
-def show_schema():
+def generate_heading(content):
+    print("="*100)
+    print(f"{content.center(100)}")
+    print("="*100)
+
+def show_schema(top_border= False):
+    if top_border:
+        print("-"*100)
     print(FORMAT.format(
         "Title",
         "Duration",
@@ -39,24 +46,11 @@ def display_course_from_filtered_courses(courses):
         for course in courses.values():
             display_course_information(course)
 
-def all_courses(status= None, display_course_info= True):
+def all_courses():
     all_courses_data = load_courses()
-    if display_course_info:
-        print("="*100)
-        print(f"All {status+" Courses" if status else "Courses" } Catalog".center(100))
-        print("="*100)
-        show_schema()
-    filtered_courses = []
-    for course in all_courses_data.values():
-        if status:
-            if status == course["Status"]:
-                filtered_courses.append(course)
-            else:
-                continue
-        if display_course_info:
-            display_course_information(course)
-
-    return filtered_courses if status else all_courses
+    generate_heading("All Courses Catalog")
+    show_schema()
+    display_course_from_filtered_courses(all_courses_data)
 
 def search_course(search):
     matched_courses = []
@@ -64,9 +58,7 @@ def search_course(search):
     for course in courses.values():
         if re.search(search, course["Title"], re.IGNORECASE):
             matched_courses.append(course)
-    print("="*100)
-    print("Seach Results".center(100))
-    print("="*100)
+    generate_heading("Search Results")
     if matched_courses:
         show_schema()
         for course in matched_courses:
@@ -75,9 +67,6 @@ def search_course(search):
     else:
         print("No Matched Results".center(100))
         return []
-
-def sort_courses(params):
-    pass
 
 def show_course():
     pass
